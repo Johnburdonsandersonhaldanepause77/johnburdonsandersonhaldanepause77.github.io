@@ -29,19 +29,20 @@
 <body class="demo-body antialiased">
     <div hidden=""><!--$--><!--/$--></div>
     <div class="min-h-screen bg-zinc-50">
-        <header class="flex items-center gap-2.5 px-6 py-3 bg-indigo-950 text-white text-sm font-semibold"><img
+        <header class="flex items-center gap-2.5 px-6 py-3 bg-indigo-950 text-white text-sm font-semibold whitespace-nowrap"><img
                 src="./Axe Core Basics — A11y Scan demo_files/logo-eye.svg" alt="" width="24" height="24"
+                class="shrink-0"
                 aria-hidden="true">A11y Scan — Demo Pages</header>
         <div class="p-6">
             <div>
                 <div class="bg-zinc-800 p-4">
                     <div class="flex items-center justify-between max-w-4xl mx-auto"><img
                             src="./Axe Core Basics — A11y Scan demo_files/logo-placeholder.png" width="120" height="40" alt="Northstar logo">
-                        <nav class="flex gap-4"><a href="https://a11yscan.yantrakit.com/demo/axe-core-basics"
+                        <nav class="flex gap-8"><a href="https://a11yscan.yantrakit.com/demo/axe-core-basics"
                                 class="text-white text-sm">Home</a><a
                                 href="https://a11yscan.yantrakit.com/demo/axe-core-basics#about"
                                 class="text-white text-sm">About</a><a
-                                href="https://a11yscan.yantrakit.com/demo/axe-core-basics#contact">Contact</a></nav>
+                                href="https://a11yscan.yantrakit.com/demo/axe-core-basics#contact" class="text-white text-sm">Contact</a></nav>
                     </div>
                 </div>
                 <div
