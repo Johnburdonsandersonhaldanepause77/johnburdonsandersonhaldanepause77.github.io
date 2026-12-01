@@ -1,6 +1,7 @@
-<!DOCTYPE html>
+
 <!-- saved from url=(0059)https://a11yscan.yantrakit.com/demo/axe-core-basics#gallery -->
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
