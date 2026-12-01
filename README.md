@@ -35,18 +35,18 @@
             <div>
                 <div class="bg-zinc-800 p-4">
                     <div class="flex items-center justify-between max-w-4xl mx-auto"><img
-                            src="./Axe Core Basics — A11y Scan demo_files/logo-placeholder.png" width="120" height="40">
+                            src="./Axe Core Basics — A11y Scan demo_files/logo-placeholder.png" width="120" height="40" alt="Northstar logo">
                         <nav class="flex gap-4"><a href="https://a11yscan.yantrakit.com/demo/axe-core-basics"
                                 class="text-white text-sm">Home</a><a
                                 href="https://a11yscan.yantrakit.com/demo/axe-core-basics#about"
                                 class="text-white text-sm">About</a><a
-                                href="https://a11yscan.yantrakit.com/demo/axe-core-basics#contact"></a></nav>
+                                href="https://a11yscan.yantrakit.com/demo/axe-core-basics#contact">Contact</a></nav>
                     </div>
                 </div>
                 <div
                     style="margin:20px 16px;padding:16px;background:#f0f9ff;border:2px solid #0284c7;border-radius:8px;max-width:calc(4 * 16rem)">
                     <h3 style="margin:0 0 8px;font-size:14px;font-weight:bold;color:#0c4a6e">How to Test This Page</h3>
-                    <ol style="margin:0 0 12px;padding-left:20px;font-size:13px;color:#0c4a6e">
+                    <ol style="margin:0 0 12px;padding-left:20px;font-size:13px;coloimgr:#0c4a6e">
                         <li>Open this page in Chrome</li>
                         <li>Open the A11y Scan side panel</li>
                         <li>Click Scan Page</li>
@@ -64,18 +64,20 @@
                         <h1 class="text-3xl font-bold mb-4">Welcome to the Demo Site</h1>
                         <h3 class="text-lg text-zinc-600 mb-6">This page tests accessibility scanning</h3><a
                             href="https://a11yscan.yantrakit.com/demo/axe-core-basics#gallery"><img
-                                src="./Axe Core Basics — A11y Scan demo_files/hero-placeholder.png" width="600"
+                                src="./Axe Core Basics — A11y Scan demo_files/hero-placeholder.png" width="600" alt="minimalist image of mountains"
                                 height="200"></a>
                     </div>
                 </div>
                 <div class="max-w-4xl mx-auto px-4 py-8">
                     <h2></h2>
                     <p class="mb-4">This is a demo page with intentional accessibility violations.</p>
-                    <p class="mb-6" style="color:#999999">This paragraph has insufficient color contrast against the
+                    <p class="mb-6">This paragraph has insufficient color contrast against the
                         white background, making it difficult to read for users with low vision.</p>
                     <div class="mb-6">
+                    <ol>
                         <li>This list item is not inside a ul or ol</li>
                         <li>Neither is this one</li>
+                    </ol>
                     </div>
                     <div class="mb-6"><img src="./Axe Core Basics — A11y Scan demo_files/avatar-placeholder.png"
                             alt="Commander Shepard's profile photo" width="80" height="80" class="rounded-full"></div>
@@ -85,7 +87,7 @@
                     <div class="mb-4"><label for="email" class="block text-sm font-medium mb-1">Email</label><input
                             id="email" type="email" class="border border-zinc-300 rounded px-3 py-2 w-full max-w-sm">
                     </div>
-                    <div class="mb-4"><span class="block text-sm mb-1">Message</span><input type="text"
+                    <div class="mb-4"><span id="messageSpan" class="block text-sm mb-1">Message</span><input type="text" aria-labelledby="messageSpan"
                             class="border border-zinc-300 rounded px-3 py-2 w-full max-w-sm"></div><button
                         class="bg-indigo-950 text-white px-4 py-2 rounded font-medium">Submit
                         Application</button>
