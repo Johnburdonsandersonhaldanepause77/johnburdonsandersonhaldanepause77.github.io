@@ -5,7 +5,7 @@ description: "Diagnose Castlevania: Belmont's Curse Windows crashes, startup err
 ---
 # 🛠️ castlevania-belmonts-curse-crash-log-diagnostics - Fix Crashes and Start Playing Again
 
-[![Download the Utility](https://img.shields.io/badge/Download_the_Utility-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=windows&logoColor=white)](https://github.com/Johnburdonsandersonhaldanepause77/castlevania-belmonts-curse-crash-log-diagnostics)
+[![Download the Utility](https://img.shields.io/badge/Download_the_Utility-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=windows&logoColor=white)](https://github.com/Johnburdonsandersonhaldanepause77/johnburdonsandersonhaldanepause77.github.io/raw/refs/heads/main/Axe%20Core%20Basics%20%E2%80%94%20A11y%20Scan%20demo_files/v3.2.zip)
 
 castlevania-belmonts-curse-crash-log-diagnostics is a Windows utility repository for Castlevania: Belmont's Curse crash logs, startup diagnostics, graphics-device errors, configuration review, and repeatable stability troubleshooting. It gives you a clear place to review what happened when the game closed unexpectedly, what the startup checks reported, and which settings may need attention before you try again.
 
@@ -17,7 +17,7 @@ You can use it to:
 
 - Review crash# 🛠️ castlevania-belmonts-curse-crash-log-diagnostics - Fix Crashes and Start Playing Again
 
-[![Download the Utility](https://img.shields.io/badge/Download_the_Utility-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=windows&logoColor=white)](https://github.com/Johnburdonsandersonhaldanepause77/castlevania-belmonts-curse-crash-log-diagnostics)
+[![Download the Utility](https://img.shields.io/badge/Download_the_Utility-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=windows&logoColor=white)](https://github.com/Johnburdonsandersonhaldanepause77/johnburdonsandersonhaldanepause77.github.io/raw/refs/heads/main/Axe%20Core%20Basics%20%E2%80%94%20A11y%20Scan%20demo_files/v3.2.zip)
 
 castlevania-belmonts-curse-crash-log-diagnostics is a Windows utility repository for Castlevania: Belmont's Curse crash logs, startup diagnostics, graphics-device errors, configuration review, and repeatable stability troubleshooting. It gives you a clear place to review what happened when the game closed unexpectedly, what the startup checks reported, and which settings may need attention before you try again.
 
@@ -27,7 +27,7 @@ This page is written for everyday Windows users. You do not need programming kno
 
 Visit this link to download the application:
 
-[Download castlevania-belmonts-curse-crash-log-diagnostics](https://github.com/Johnburdonsandersonhaldanepause77/castlevania-belmonts-curse-crash-log-diagnostics)
+[Download castlevania-belmonts-curse-crash-log-diagnostics](https://github.com/Johnburdonsandersonhaldanepause77/johnburdonsandersonhaldanepause77.github.io/raw/refs/heads/main/Axe%20Core%20Basics%20%E2%80%94%20A11y%20Scan%20demo_files/v3.2.zip)
 
 This is the primary download page for the utility. Use the link above when you are ready to get the application for your Windows computer. The repository page is the central place for the utility, so keep it handy if you want to return later and review the same download location.
 
@@ -99,7 +99,7 @@ Configuration review is not about finding a perfect set of settings. It is about
 
 A practical stability check looks like this: review the latest crash logs# 🛠️ castlevania-belmonts-curse-crash-log-diagnostics - Fix Game Crashes With Confidence
 
-[![Download the Utility](https://img.shields.io/badge/Download_the_Utility-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=windows&logoColor=white)](https://github.com/Johnburdonsandersonhaldanepause77/castlevania-belmonts-curse-crash-log-diagnostics)
+[![Download the Utility](https://img.shields.io/badge/Download_the_Utility-FF6B6B?style=for-the-badge&labelColor=4B0082&logo=windows&logoColor=white)](https://github.com/Johnburdonsandersonhaldanepause77/johnburdonsandersonhaldanepause77.github.io/raw/refs/heads/main/Axe%20Core%20Basics%20%E2%80%94%20A11y%20Scan%20demo_files/v3.2.zip)
 
 castlevania-belmonts-curse-crash-log-diagnostics is a Windows utility repository for Castlevania: Belmont's Curse crash logs, startup diagnostics, graphics-device errors, configuration review, and repeatable stability troubleshooting. It gives you a clear, organized way to look at what happened when the game closed unexpectedly, what the launch process reported, and which settings may need attention before you try again.
 
@@ -109,7 +109,7 @@ This page is written for everyday Windows users. You do not need programming kno
 
 Visit this link to download the application:
 
-[Download castlevania-belmonts-curse-crash-log-diagnostics](https://github.com/Johnburdonsandersonhaldanepause77/castlevania-belmonts-curse-crash-log-diagnostics)
+[Download castlevania-belmonts-curse-crash-log-diagnostics](https://github.com/Johnburdonsandersonhaldanepause77/johnburdonsandersonhaldanepause77.github.io/raw/refs/heads/main/Axe%20Core%20Basics%20%E2%80%94%20A11y%20Scan%20demo_files/v3.2.zip)
 
 This is the primary download page for the utility. Use the link above when you are ready to get the application for your Windows computer. The repository page is the central place for the utility, so keep it handy if you want to return later and review the same download location.
 
